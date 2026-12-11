@@ -313,7 +313,7 @@ h1, h2, h3, h4 {
 }
 .credential-strip .container {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 0;
 }
 .cred-item {
@@ -321,7 +321,7 @@ h1, h2, h3, h4 {
   align-items: flex-start;
   justify-content: flex-start;
   gap: 10px;
-  padding: 10px 28px 10px 56px;
+  padding: 10px 24px 10px 36px;
   border-right: 1px solid rgba(255,255,255,0.12);
   border-bottom: 1px solid rgba(255,255,255,0.12);
   color: rgba(255,255,255,0.82);
@@ -330,8 +330,8 @@ h1, h2, h3, h4 {
   letter-spacing: 0.04em;
   line-height: 1.5;
 }
-.cred-item:nth-child(3n) { border-right: none; }
-.cred-item:nth-child(n+4) { border-bottom: none; }
+.cred-item:nth-child(4n) { border-right: none; }
+.cred-item:nth-child(n+5) { border-bottom: none; }
 .cred-dot {
   display: inline-block;
   width: 6px;
@@ -1244,6 +1244,13 @@ a.treatment-card {
   .about-dr-grid { grid-template-columns: 240px 1fr; gap: 48px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
+
+  .credential-strip .container { grid-template-columns: repeat(2, 1fr); }
+  .cred-item { padding-left: 28px; border-right: 1px solid rgba(255,255,255,0.12); border-bottom: 1px solid rgba(255,255,255,0.12); }
+  .cred-item:nth-child(4n) { border-right: 1px solid rgba(255,255,255,0.12); }
+  .cred-item:nth-child(2n) { border-right: none; }
+  .cred-item:nth-child(n+5) { border-bottom: 1px solid rgba(255,255,255,0.12); }
+  .cred-item:nth-child(n+7) { border-bottom: none; }
 }
 
 @media (max-width: 768px) {
@@ -1301,12 +1308,6 @@ a.treatment-card {
   .footer-grid { grid-template-columns: 1fr; gap: 32px; }
   .footer-bottom { flex-direction: column; text-align: center; }
 
-  .credential-strip .container { grid-template-columns: repeat(2, 1fr); }
-  .cred-item { padding-left: 28px; border-right: 1px solid rgba(255,255,255,0.12); border-bottom: 1px solid rgba(255,255,255,0.12); }
-  .cred-item:nth-child(3n) { border-right: 1px solid rgba(255,255,255,0.12); }
-  .cred-item:nth-child(2n) { border-right: none; }
-  .cred-item:nth-child(n+4) { border-bottom: 1px solid rgba(255,255,255,0.12); }
-  .cred-item:nth-child(n+5) { border-bottom: none; }
 }
 
 @media (max-width: 480px) {
